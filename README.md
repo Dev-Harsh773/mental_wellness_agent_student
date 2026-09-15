@@ -169,5 +169,4 @@ UK: Call Samaritans at 116 123
 Global: Visit findahelpline.com for local resources
 License
 MIT License - feel free to use, modify, and distribute with attribution.
-Created by Nisarg Kadam – Agentic AI & Automation Architect
 Building local-first AI systems for human wellbeing.
