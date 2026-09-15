@@ -2,7 +2,6 @@
 
 A local-first, multi-agent Mental Wellness AI system built with LangGraph. Implements a **Supervisor → Planner → Executor → Aggregator** architecture for safe, supportive mental wellness conversations.
 
-**Author:** Nisarg Kadam – Agentic AI & Automation Architect
 
 ## Architecture
 User Input
